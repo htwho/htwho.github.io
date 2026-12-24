@@ -7,10 +7,37 @@ markdown: kramdown
 permalink: pretty
 orcid_url: "https://orcid.org/0000-0001-9049-7580"
 github_url: "https://github.com/htwho"
-website_url: "https://htwho.github.io/"
 researchgate_url: "https://www.researchgate.net/profile/Hsuan-Ting-Lai"
 scholar_url: "https://scholar.google.com.tw/citations?user=9P2kYnIAAAAJ"
 x_url: "https://x.com/htwho20"
+
+# Bolded wherever an author list is printed (_includes/authors.html).
+author_highlight: "Lai, H.-T."
+
+# Used by jekyll-seo-tag for search results and link previews.
+lang: en
+author: "Hsuan-Ting Lai"
+logo: /assets/images/planet.png
+social:
+  name: "Hsuan-Ting Lai"
+  links:
+    - "https://orcid.org/0000-0001-9049-7580"
+    - "https://scholar.google.com.tw/citations?user=9P2kYnIAAAAJ"
+    - "https://www.researchgate.net/profile/Hsuan-Ting-Lai"
+    - "https://github.com/htwho"
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-redirect-from
+
+# Setting exclude replaces Jekyll's defaults, so list those here too.
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - .jekyll-cache/
 
 collections:
   publications:

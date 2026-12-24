@@ -1,0 +1,14 @@
+# Academic profile links. `config_key` names the URL in _config.yml;
+# `icon` names an icon in _includes/service-icon.html.
+- label: Google Scholar
+  icon: scholar
+  config_key: scholar_url
+- label: ResearchGate
+  icon: researchgate
+  config_key: researchgate_url
+- label: ORCID
+  icon: orcid
+  config_key: orcid_url
+- label: GitHub
+  icon: github
+  config_key: github_url

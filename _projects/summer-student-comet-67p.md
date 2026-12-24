@@ -53,22 +53,22 @@ The results showed that both water and methanol activity generally increased as 
 
 <div class="figure-stack">
   <figure class="figure-card">
-    <img src="{{ '/assets/images/MIRO/H218O&CH3OH_evolution_3months.png' | relative_url }}" alt="Time evolution of H2-18O and CH3OH line areas around the perihelion passage of comet 67P" />
+    <img loading="lazy" decoding="async" src="{{ '/assets/images/MIRO/H218O-CH3OH_evolution_3months.webp' | relative_url }}" alt="Time evolution of H2-18O and CH3OH line areas around the perihelion passage of comet 67P" />
     <figcaption class="media-caption">Figure 1. Time evolution of the `H2^18O` and `CH3OH` line areas derived from Rosetta MIRO observations around the 2015 perihelion passage of comet 67P. Both species show a general increase in activity as the comet approaches perihelion, reflecting stronger solar-driven sublimation and enhanced coma production.</figcaption>
   </figure>
 
   <figure class="figure-card">
-    <img src="{{ '/assets/images/MIRO/H218O_preri.png' | relative_url }}" alt="Regional maps of H2-18O emission on comet 67P for different months and solar zenith angle conditions" />
+    <img loading="lazy" decoding="async" src="{{ '/assets/images/MIRO/H218O_preri.webp' | relative_url }}" alt="Regional maps of H2-18O emission on comet 67P for different months and solar zenith angle conditions" />
     <figcaption class="media-caption">Figure 2. Regional distribution of `H2^18O` emission on comet 67P from June to August 2015, separated into sunlit (`SZA < 90 degrees`) and nightside (`SZA > 90 degrees`) conditions. The maps show strong illumination dependence and highlight localized active regions that contributed most strongly to water outgassing during the pre-perihelion and perihelion interval.</figcaption>
   </figure>
 
   <figure class="figure-card">
-    <img class="figure-image-wide" src="{{ '/assets/images/MIRO/H218O_track.png' | relative_url }}" alt="Scatter map of H2-18O line areas projected onto the surface of comet 67P" />
+    <img loading="lazy" decoding="async" class="figure-image-wide" src="{{ '/assets/images/MIRO/H218O_track.webp' | relative_url }}" alt="Scatter map of H2-18O line areas projected onto the surface of comet 67P" />
     <figcaption class="media-caption">Figure 3. Surface tracks of individual `H2^18O` measurements projected onto comet 67P for June, July, and August 2015. Each colored point marks a MIRO sampling location on the nucleus, with color indicating the observed line area. The figure shows how the observation coverage and emission strength changed month by month as Rosetta monitored the evolving water activity of the comet.</figcaption>
   </figure>
 
   <figure class="figure-card">
-    <img class="figure-image-wide" src="{{ '/assets/images/MIRO/H218O_track_avg.png' | relative_url }}" alt="Monthly averaged map of H2-18O line areas on comet 67P" />
+    <img loading="lazy" decoding="async" class="figure-image-wide" src="{{ '/assets/images/MIRO/H218O_track_avg.webp' | relative_url }}" alt="Monthly averaged map of H2-18O line areas on comet 67P" />
     <figcaption class="media-caption">Figure 4. Monthly averaged maps of `H2^18O` line area on the surface of comet 67P for June, July, and August 2015. Compared with the track-based measurements in Figure 3, these averaged distributions emphasize persistent active regions and show that water outgassing strengthened toward perihelion, especially across southern latitudes and selected localized source areas.</figcaption>
   </figure>
 </div>

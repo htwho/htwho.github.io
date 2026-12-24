@@ -5,7 +5,7 @@ image: ""
 github: ""
 demo: ""
 stage: "phd_geophysics"
-stage_title: "Ph.D. Research in Geophysics"
+stage_title: "Ph.D. Research"
 order: 1
 period: "Sep. 2024 - Present"
 ---
@@ -49,12 +49,12 @@ Recent analysis indicates that this anomaly was primarily associated with heat r
 
 <div class="figure-stack">
   <figure class="figure-card">
-    <img src="{{ '/assets/images/MiDAS/MiDAS_project.png' | relative_url }}" alt="Overview of the MiDAS project and the regional setting of the Milun fault in eastern Taiwan" />
+    <img loading="lazy" decoding="async" src="{{ '/assets/images/MiDAS/MiDAS_project.webp' | relative_url }}" alt="Overview of the MiDAS project and the regional setting of the Milun fault in eastern Taiwan" />
     <figcaption class="media-caption">Figure 1. Regional overview of the MiDAS project and the Milun fault system in eastern Taiwan. The figure shows the tectonic setting of Taiwan, the location of the Milun fault within the Longitudinal Valley, and the local deployment of the MiDAS monitoring network, including drilling sites, fiber paths, geophones, and mapped surface rupture traces.</figcaption>
   </figure>
 
   <figure class="figure-card">
-    <img class="figure-image-narrow" src="{{ '/assets/images/MiDAS/MiDAS_cross-section.png' | relative_url }}" alt="Cross-section of MiDAS boreholes and instrumentation across the Milun fault" />
+    <img loading="lazy" decoding="async" class="figure-image-narrow" src="{{ '/assets/images/MiDAS/MiDAS_cross-section.webp' | relative_url }}" alt="Cross-section of MiDAS boreholes and instrumentation across the Milun fault" />
     <figcaption class="media-caption">Figure 2. Cross-sectional view of the MiDAS borehole configuration across the Milun fault. Hole-A intersects the fault zone and is equipped with optical fiber and multiple downhole instruments, providing continuous temperature observations at depth. The geometry highlights why Hole-A is well suited for resolving thermal variations associated with the fault zone and the surrounding stratigraphic units.</figcaption>
   </figure>
 </div>

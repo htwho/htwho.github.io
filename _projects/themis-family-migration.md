@@ -5,15 +5,15 @@ image: ""
 github: ""
 demo: ""
 stage: "phd_geophysics"
-stage_title: "Ph.D. Research in Geophysics"
+stage_title: "Ph.D. Research"
 order: 2
-period: "Dec. 2025 - 2026"
+period: "Dec. 2025 - Present"
 ---
 
 
 <div class="project-meta-card" markdown="1">
 
-**Period:** Dec. 2025 - 2026
+**Period:** Dec. 2025 - Present
 
 **Advisor:** Prof. Wing-Huen Ip  
 **Affiliation:** Department of Earth Sciences / Institute of Astronomy, National Central University
@@ -73,12 +73,12 @@ Close-encounter statistics reveal an important distinction between the pathways.
 
 <div class="figure-stack">
   <figure class="figure-card">
-    <img src="{{ '/assets/images/Themis/Themis_1.png' | relative_url }}" alt="Figure 1" />
+    <img loading="lazy" decoding="async" src="{{ '/assets/images/Themis/Themis_1.webp' | relative_url }}" alt="Orbital-element plot of the 4,782 Themis family members near the 9:4, 11:5 and 2:1 Jovian mean-motion resonances" />
     <figcaption class="media-caption">Figure 1. The 4,782-member Themis family in orbital-element space. Its location between 3.02 and 3.27 au places it near the 9:4, 11:5, and 2:1 Jovian mean-motion resonances, allowing size- and obliquity-dependent Yarkovsky drift to deliver members toward resonance boundaries.</figcaption>
   </figure>
 
   <figure class="figure-card">
-    <img src="{{ '/assets/images/Themis/Themis_2.png' | relative_url }}" alt="Figure 2" />
+    <img loading="lazy" decoding="async" src="{{ '/assets/images/Themis/Themis_2.webp' | relative_url }}" alt="Orbital evolution of an ejected Themis family asteroid, from Yarkovsky drift through resonance excitation to ejection" />
     <figcaption class="media-caption">Figure 2. Representative evolution of an ejected Themis-family asteroid: gradual Yarkovsky migration is followed by resonance-controlled excitation, departure from the stable family region, chaotic planetary encounters, and final ejection.</figcaption>
   </figure>
 </div>

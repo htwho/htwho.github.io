@@ -45,27 +45,27 @@ This undergraduate research contributed to a broader effort to connect observed 
 
 <div class="figure-stack">
   <figure class="figure-card">
-    <img src="{{ '/assets/images/BCGs/SDSS.png' | relative_url }}" alt="SDSS Navigate interface used to inspect the morphology of a brightest cluster galaxy" />
+    <img loading="lazy" decoding="async" src="{{ '/assets/images/BCGs/SDSS.webp' | relative_url }}" alt="SDSS Navigate interface used to inspect the morphology of a brightest cluster galaxy" />
     <figcaption class="media-caption">Figure 1. Example of the SDSS Navigate interface used to inspect the morphology and environment of a brightest cluster galaxy. This view was used for visual screening of candidate systems and for checking whether nearby light concentrations were plausible companion cores or unrelated neighboring objects.</figcaption>
   </figure>
 
   <figure class="figure-card">
-    <img src="{{ '/assets/images/BCGs/building the model.png' | relative_url }}" alt="Workflow for constructing the image model of a brightest cluster galaxy" />
+    <img loading="lazy" decoding="async" src="{{ '/assets/images/BCGs/building-the-model.webp' | relative_url }}" alt="Workflow for constructing the image model of a brightest cluster galaxy" />
     <figcaption class="media-caption">Figure 2. Illustration of the image-modeling workflow. The panels show the original galaxy field, a smooth model of the central galaxy light distribution, and the residual image after subtraction, which helps reveal faint nearby structures and potential secondary cores embedded in the halo of the BCG.</figcaption>
   </figure>
 
   <figure class="figure-card">
-    <img src="{{ '/assets/images/BCGs/BCGs_R50.png' | relative_url }}" alt="Comparison of source detection before and after applying the petroR50-based central selection region" />
+    <img loading="lazy" decoding="async" src="{{ '/assets/images/BCGs/BCGs_R50.webp' | relative_url }}" alt="Comparison of source detection before and after applying the petroR50-based central selection region" />
     <figcaption class="media-caption">Figure 3. Comparison of source detection and the adopted central selection region based on `petroR50` in the SDSS `r` band. This criterion was used to define the inner region of the BCG and to separate candidate multiple cores near the galaxy center from more distant surrounding sources.</figcaption>
   </figure>
 
   <figure class="figure-card">
-    <img src="{{ '/assets/images/BCGs/original_BCGs.png' | relative_url }}" alt="Original image of a brightest cluster galaxy and its surrounding field" />
+    <img loading="lazy" decoding="async" src="{{ '/assets/images/BCGs/original_BCGs.webp' | relative_url }}" alt="Original image of a brightest cluster galaxy and its surrounding field" />
     <figcaption class="media-caption">Figure 4. Original image of a brightest cluster galaxy and its local environment. The image shows the bright central galaxy embedded in a crowded cluster field, illustrating the observational challenge of identifying compact inner companions against diffuse galaxy light and nearby foreground or background sources.</figcaption>
   </figure>
 
   <figure class="figure-card">
-    <img src="{{ '/assets/images/BCGs/detect_BCGs.png' | relative_url }}" alt="Detected sources overlaid on the brightest cluster galaxy image" />
+    <img loading="lazy" decoding="async" src="{{ '/assets/images/BCGs/detect_BCGs.webp' | relative_url }}" alt="Detected sources overlaid on the brightest cluster galaxy image" />
     <figcaption class="media-caption">Figure 5. Source-detection result for the same BCG field. The overlaid markers indicate objects identified by the detection pipeline and illustrate how the analysis isolated compact sources around the galaxy center for subsequent classification as possible multiple-core candidates.</figcaption>
   </figure>
 

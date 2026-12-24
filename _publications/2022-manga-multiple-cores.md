@@ -1,6 +1,7 @@
 ---
-title: "SDSS-IV MaNGA: Cannibalism Caught in the Act-On the Frequency of Occurrence of Multiple Cores in Brightest Cluster Galaxies"
-authors: "Hsu, Y.-H.; Lin, Y.-T.; Huang, S.; Nelson, D.; Rodriguez-Gomez, V.; Lai, H.-T.; and collaborators"
+title: "SDSS-IV MaNGA: Cannibalism Caught in the Act—On the Frequency of Occurrence of Multiple Cores in Brightest Cluster Galaxies"
+authors: "Hsu, Y.-H.*, Lin, Y.-T., Huang, S., Nelson, D., Rodriguez-Gomez, V., Lai, H.-T., et al."
+description: "Frequency of multiple cores in brightest cluster galaxies from SDSS-IV MaNGA as a proxy for merger rates (ApJ, 2022)."
 year: 2022
 venue: "The Astrophysical Journal, 933(1), 61"
 doi: "10.3847/1538-4357/ac6d66"

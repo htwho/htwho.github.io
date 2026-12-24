@@ -54,6 +54,7 @@ This project also served as a foundation for connecting database content with ot
   <iframe src="https://drive.google.com/file/d/1lIjilNOEjYIEqQIkV2ifOdy_NdV9ehXO/preview"
           title="Geological database project demonstration"
           allow="autoplay"
+          loading="lazy"
           frameborder="0"
           allowfullscreen>
   </iframe>

@@ -51,7 +51,7 @@ In addition to the multi-event analysis, the project examined the `M 6.83` earth
 
 <div class="figure-stack">
   <figure class="figure-card">
-    <img src="{{ '/assets/images/Geo/GW_6stations.png' | relative_url }}" alt="Distribution of groundwater monitoring stations and earthquake epicenters used in the earthquake hydrology investigation" />
+    <img loading="lazy" decoding="async" src="{{ '/assets/images/Geo/GW_6stations.webp' | relative_url }}" alt="Distribution of groundwater monitoring stations and earthquake epicenters used in the earthquake hydrology investigation" />
     <figcaption class="media-caption">Figure 1. Distribution of the six groundwater monitoring stations and the earthquake epicenters analyzed in this study. The dataset includes 49 earthquakes with magnitude greater than 6.0 between January 2007 and December 2022, after excluding overlapping events and cases without usable station records. This monitoring network provided the spatial framework for comparing coseismic groundwater-level responses across Taiwan.</figcaption>
   </figure>
 </div>

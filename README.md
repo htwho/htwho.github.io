@@ -15,3 +15,13 @@ The site presents my academic profile, curriculum vitae, research projects, publ
 - `Projects`: research and technical project portfolio
 - `Contact`: academic links and contact information
 
+
+## Updating the Site
+
+- **New presentation:** add an entry at the top of `_data/presentations.yml`. The Presentations page, the CV page's "Recent Presentations" and the home page's "News" all update from it.
+- **New publication:** add a Markdown file to `_publications/` with `title`, `authors`, `description`, `year`, `venue`, `doi` and `pdf` in its front matter. The Publications page groups entries by year automatically.
+- **New project:** add a Markdown file to `_projects/`. `stage` and `stage_title` choose its group on the Projects page and `order` its position.
+- **Navigation and profile links:** edit `_data/navigation.yml` and `_data/social.yml`.
+- **Images:** save figures as WebP (for example `cwebp -q 90 in.png -o out.webp`) under `assets/images/`, at most about 2000 px wide.
+
+Preview locally with `bundle exec jekyll serve`.

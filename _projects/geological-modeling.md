@@ -61,6 +61,7 @@ The platform was designed to improve the accessibility of large geological model
   <iframe src="https://drive.google.com/file/d/1CWgwgOVV1dR9D8kaP0LpYrTP9XdBKk8M/preview"
           title="Geological modeling demonstration"
           allow="autoplay"
+          loading="lazy"
           frameborder="0"
           allowfullscreen>
   </iframe>
@@ -69,7 +70,7 @@ The platform was designed to improve the accessibility of large geological model
 
 <div class="figure-stack">
   <figure class="figure-card">
-    <img src="{{ '/assets/images/Geo/Geo_model.png' | relative_url }}" alt="Three-dimensional geological model of the Taipei and New Taipei area" />
+    <img loading="lazy" decoding="async" src="{{ '/assets/images/Geo/Geo_model.webp' | relative_url }}" alt="Three-dimensional geological model of the Taipei and New Taipei area" />
     <figcaption class="media-caption">Three-dimensional geological model and cross-section grid visualization for the Taipei and New Taipei area.</figcaption>
   </figure>
 </div>

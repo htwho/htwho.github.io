@@ -1,6 +1,7 @@
 ---
 title: Projects
 permalink: /projects/
+description: "Research projects by Hsuan-Ting Lai in geophysics, applied geology, planetary science and observational astronomy."
 ---
 
 # 🔬 Projects

@@ -1,0 +1,5 @@
+{%- comment -%}Prints an author list with site.author_highlight in bold.
+Usage: {% include authors.html authors=page.authors %}{%- endcomment -%}
+{%- assign me = site.author_highlight -%}
+{%- assign bold_me = "<strong>" | append: me | append: "</strong>" -%}
+{{- include.authors | replace: me, bold_me -}}

@@ -1,6 +1,7 @@
 ---
 title: "The Orbital Evolution of Atira Asteroids"
-authors: "Lai, H.-T.; Ip, W.-H."
+authors: "Lai, H.-T.* and Ip, W.-H."
+description: "Long-term orbital evolution of Atira and Vatira asteroids under the Yarkovsky effect (MNRAS, 2022)."
 year: 2022
 venue: "Monthly Notices of the Royal Astronomical Society, 517(4), 5921-5929"
 doi: "10.1093/mnras/stac2991"

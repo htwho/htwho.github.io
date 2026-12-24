@@ -1,63 +1,12 @@
 ---
 title: Research Notes
 permalink: /notes/
+description: "Reading notes by Hsuan-Ting Lai on planetary science topics."
 ---
 
 # ✎ Research Notes
 
-This page is a space for ongoing ideas, reading notes, project memos, and technical reminders connected to my research.
-
-<div class="citation-blocks two-column-cards">
-  <article class="citation-card">
-    <p class="citation-year">Geophysics Notes</p>
-    <h3>Fault-zone temperature observations</h3>
-    <ul class="card-list">
-      <li>Summarize recent DTS observations and anomalies.</li>
-      <li>Track questions about borehole thermal structure and interpretation.</li>
-      <li>Record ideas for figures, comparisons, and future analyses.</li>
-    </ul>
-  </article>
-  <article class="citation-card">
-    <p class="citation-year">Planetary Science Notes</p>
-    <h3>Orbital evolution and cometary science</h3>
-    <ul class="card-list">
-      <li>Collect short notes on Yarkovsky-driven migration pathways.</li>
-      <li>Write down resonance-related questions from simulations.</li>
-      <li>Keep reminders about comet 67P composition and MIRO interpretation.</li>
-    </ul>
-  </article>
-</div>
-
-<div class="citation-blocks two-column-cards">
-  <article class="citation-card">
-    <p class="citation-year">Project Memos</p>
-    <h3>Work-in-progress ideas</h3>
-    <ul class="card-list">
-      <li>Methods to revisit</li>
-      <li>Results that need verification</li>
-      <li>Slides or poster revisions to prepare</li>
-      <li>Questions to discuss with advisors and collaborators</li>
-    </ul>
-  </article>
-  <article class="citation-card">
-    <p class="citation-year">Reading Notes Template</p>
-    <h3>Suggested note structure</h3>
-    <ul class="card-list">
-      <li>Paper / source title</li>
-      <li>Main question and motivation</li>
-      <li>Method or dataset</li>
-      <li>Key result</li>
-      <li>What it changes for my own research</li>
-    </ul>
-  </article>
-</div>
-
-<div class="citation-blocks">
-  <article class="citation-card">
-    <p class="citation-year">How To Use This Page</p>
-    <p class="citation-text">You can keep this page as a lightweight research notebook, or later we can turn it into a dedicated Jekyll collection such as <code>_notes</code> if you want each note to become an individual entry with its own detail page.</p>
-  </article>
-</div>
+Reading notes on papers and topics connected to my research.
 
 ## Ryugu and Bennu Notes
 
