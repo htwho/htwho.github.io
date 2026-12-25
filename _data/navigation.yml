@@ -2,23 +2,17 @@
 # `aliases` are other URLs that should highlight the item;
 # `collection` highlights the item on that collection's detail pages.
 - title: Home
-  icon: "🏠"
   url: /
-- title: About & CV
-  icon: "👤"
+- title: CV
   url: /cv/
   aliases: [/about/]
 - title: Publications
-  icon: "📚"
   url: /publications/
   collection: publications
 - title: Presentations
-  icon: "📜"
   url: /presentations/
 - title: Projects
-  icon: "🔬"
   url: /projects/
   collection: projects
 - title: Contact
-  icon: "✉️"
   url: /contact/

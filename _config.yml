@@ -17,7 +17,7 @@ author_highlight: "Lai, H.-T."
 # Used by jekyll-seo-tag for search results and link previews.
 lang: en
 author: "Hsuan-Ting Lai"
-logo: /assets/images/planet.png
+logo: /assets/images/brand/logo-512.png
 social:
   name: "Hsuan-Ting Lai"
   links:
@@ -25,6 +25,11 @@ social:
     - "https://scholar.google.com.tw/citations?user=9P2kYnIAAAAJ"
     - "https://www.researchgate.net/profile/Hsuan-Ting-Lai"
     - "https://github.com/htwho"
+
+# The site has its own layouts and stylesheet. Without this, the github-pages
+# gem applies jekyll-theme-primer, whose style.scss can overwrite
+# assets/css/style.css during `jekyll serve` rebuilds.
+theme: null
 
 plugins:
   - jekyll-seo-tag

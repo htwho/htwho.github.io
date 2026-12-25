@@ -15,7 +15,7 @@ period: "Dec. 2025 - Present"
 
 **Period:** Dec. 2025 - Present
 
-**Advisor:** Prof. Wing-Huen Ip  
+**Collaborator:** Prof. Wing-Huen Ip  
 **Affiliation:** Department of Earth Sciences / Institute of Astronomy, National Central University
 
 **Keywords:** Themis family asteroids, resonance classification, mean-motion resonances, close-encounter statistics, dynamical pathways

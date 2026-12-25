@@ -15,37 +15,44 @@
       })();
     </script>
     {% seo %}
-    <link rel="icon" href="{{ '/assets/images/planet_1.png' | relative_url }}" type="image/png" />
-    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}" />
+    <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="{{ '/assets/images/brand/favicon.svg' | relative_url }}" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="{{ '/assets/images/brand/apple-touch-icon.png' | relative_url }}" />
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}" />
   </head>
   <body>
     <header class="site-header">
       <div class="header-shell">
         <div class="container header-row">
-          <h1 class="site-title"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
-          <button
-            class="theme-toggle"
-            id="theme-toggle"
-            type="button"
-            aria-label="Toggle color theme"
-            aria-pressed="false"
-          >
-            <span class="theme-toggle-icon" aria-hidden="true"><span class="theme-when-light">🌤️</span><span class="theme-when-dark">🌙</span></span>
-            <span class="theme-toggle-label"><span class="theme-when-light">Light Theme</span><span class="theme-when-dark">Dark Theme</span></span>
-          </button>
-        </div>
-        <div class="header-nav-wrap">
-          <nav class="container header-nav" aria-label="Primary">
+          <h1 class="site-title"><a href="{{ '/' | relative_url }}"><img class="site-logo" src="{{ '/assets/images/brand/mark.svg' | relative_url }}" alt="" width="34" height="34" />{{ site.title }}</a></h1>
+          <nav class="header-nav" aria-label="Primary">
             <ul class="nav-list">
               {%- for item in site.data.navigation %}
               {%- assign active = false %}
               {%- if page.url == item.url %}{% assign active = true %}{% endif %}
               {%- if item.aliases contains page.url %}{% assign active = true %}{% endif %}
               {%- if item.collection and page.collection == item.collection %}{% assign active = true %}{% endif %}
-              <li><a class="nav-link{% if active %} is-active{% endif %}" href="{{ item.url | relative_url }}"{% if active %} aria-current="page"{% endif %}><span class="nav-icon" aria-hidden="true">{{ item.icon }}</span><span>{{ item.title }}</span></a></li>
+              <li><a class="nav-link{% if active %} is-active{% endif %}" href="{{ item.url | relative_url }}"{% if active %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
               {%- endfor %}
             </ul>
           </nav>
+          <button
+            class="theme-toggle"
+            id="theme-toggle"
+            type="button"
+            aria-label="Dark theme"
+            aria-pressed="false"
+            title="Switch between light and dark theme"
+          >
+            <span class="theme-toggle-option theme-toggle-light" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+              <span class="theme-toggle-text">Light</span>
+            </span>
+            <span class="theme-toggle-option theme-toggle-dark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+              <span class="theme-toggle-text">Dark</span>
+            </span>
+          </button>
         </div>
       </div>
     </header>
@@ -56,7 +63,7 @@
           <p class="sidebar-label">Academic Profile</p>
           <img
             class="sidebar-avatar"
-            src="{{ '/assets/images/planet.png' | relative_url }}"
+            src="{{ '/assets/images/avatar.png' | relative_url }}"
             alt=""
           />
           <h2 class="sidebar-name">{{ site.title }}</h2>
@@ -98,7 +105,7 @@
 
         function applyTheme(theme) {
           root.setAttribute("data-theme", theme);
-          // The button's icon and label follow data-theme through CSS (.theme-when-*).
+          // The switch's look follows data-theme through CSS; aria-pressed tells screen readers.
           if (toggle) toggle.setAttribute("aria-pressed", String(theme === "dark"));
         }
 

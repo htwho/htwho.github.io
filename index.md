@@ -9,10 +9,9 @@ description: "Hsuan-Ting Lai, Ph.D. student in Geophysics at National Central Un
   <h1 class="hero-title">{{ site.title }}</h1>
   <p class="meta">Ph.D. Student in Geophysics | National Central University | Taiwan</p>
   <p class="hero-subtitle">
-    I am a Ph.D. student at the Graduate Institute of Geophysics, National Central University. My current
-    research focuses on borehole temperature monitoring using distributed temperature sensing, and the thermal
-    structure of active faults. I also work on planetary science topics, especially the dynamics and
-    long-term evolution of small bodies in the Solar System.
+    My research spans geophysics and planetary science. I use distributed temperature sensing (DTS) to
+    investigate subsurface thermal processes in active fault zones and numerical simulations to explore the
+    orbital dynamics, migration, and long-term evolution of small bodies in the Solar System.
   </p>
 </section>
 
@@ -74,11 +73,11 @@ description: "Hsuan-Ting Lai, Ph.D. student in Geophysics at National Central Un
 
 <div class="citation-blocks two-column-cards">
   <article class="citation-card compact-card">
-    <p class="citation-year">About &amp; CV</p>
+    <p class="citation-year">CV</p>
     <p class="citation-text">
       Background, education, work experience, and honors.
     </p>
-    <p class="citation-text"><a href="{{ '/cv/' | relative_url }}">View profile</a></p>
+    <p class="citation-text"><a href="{{ '/cv/' | relative_url }}">View CV</a></p>
   </article>
   <article class="citation-card compact-card">
     <p class="citation-year">Publications</p>

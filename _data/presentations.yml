@@ -1,11 +1,24 @@
 # Conference presentations, newest first.
-# This one file feeds the Presentations page, the "Recent Presentations"
-# list on the CV page and the "News" list on the home page.
+# This one file feeds the Presentations page and the "News" list on the
+# home page.
 #
 # date:   first day of the meeting (YYYY-MM-DD), used for sorting and grouping
 # type:   e.g. "Poster presentation", "Oral presentation"
-# short:  short meeting name for the home page and CV lists
+# short:  short meeting name for the home page News list
 # links:  any number of { label, url } pairs
+
+# Exact meeting days not yet known; 2027-01-01 only sets the sort order.
+- date: 2027-01-01
+  title: "Calibration and Analysis of Long-Term Borehole Fiber Optic Temperature Observations at the MiDAS Site"
+  authors: "Lai, H.-T.*, Ma, K.-F. and Lin, Y.-Y."
+  type: "Poster presentation"
+  event: "Taiwan Earthquake Research Center Annual Meeting (TEC 2027)"
+  short: "TEC 2027"
+  dates: "January 2027"
+  location: "Kaohsiung, Taiwan"
+  links:
+    - label: Link
+      url: "https://tec.earth.sinica.edu.tw/annualmeeting/agendalist.php"
 
 - date: 2026-07-06
   title: "Dynamical Migration Pathways of Themis Family Asteroids"
