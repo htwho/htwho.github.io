@@ -22,7 +22,7 @@ period: "Dec. 2025 - Present"
 
 **Related links**
 <ul class="meta-links">
-  <li><a href="https://acm2026.eu/conf-data/ACM2026/files/Program/Poster_sessions_ver10.pdf">ACM 2026 — Poster session</a></li>
+  <li><a href="https://cdn1.syskonf.pl/ACM2026/files/Program/Poster_sessions_ver10.pdf">ACM 2026 — Poster session</a></li>
   <li><a href="https://tps2026.conf.tw/site/order/1655/poster.aspx?sid=1655&amp;lang=en">TPS 2026 — Poster entry</a></li>
 </ul>
 

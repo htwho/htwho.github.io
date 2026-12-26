@@ -20,3 +20,6 @@ vendor/bundle/
 *.tmp
 *.temp
 *.orig
+
+# Unused figures, kept on this computer only
+_unused_images/

@@ -53,22 +53,22 @@ These results indicate that thermal forces play a significant role in shaping th
 
 <div class="figure-stack">
   <figure class="figure-card">
-    <img loading="lazy" decoding="async" class="figure-image-wide" src="{{ '/assets/images/Artiras/neo_orbit_types.jpg' | relative_url }}" alt="Classification diagram of the main near-Earth asteroid orbital groups" />
+    <img loading="lazy" decoding="async" class="figure-image-wide" src="{{ '/assets/images/Atiras/neo_orbit_types.jpg' | relative_url }}" alt="Classification diagram of the main near-Earth asteroid orbital groups" />
     <figcaption class="media-caption">Figure 1. Schematic classification of the main near-Earth asteroid groups, including Amor, Apollo, Aten, and Atira objects. These categories are defined by the semimajor axis and the perihelion or aphelion distance relative to the orbits of Earth and Venus, and they provide the basic framework for tracking orbital transitions in the numerical simulations. Image source: NASA JPL CNEOS (<a href="https://cneos.jpl.nasa.gov/about/neo_groups.html">https://cneos.jpl.nasa.gov/about/neo_groups.html</a>).</figcaption>
   </figure>
 
   <figure class="figure-card">
-    <img loading="lazy" decoding="async" class="figure-image-wide" src="{{ '/assets/images/Artiras/Yarkovsky_effect.webp' | relative_url }}" alt="Conceptual diagram of the Yarkovsky effect acting on a rotating asteroid" />
+    <img loading="lazy" decoding="async" class="figure-image-wide" src="{{ '/assets/images/Atiras/Yarkovsky_effect.webp' | relative_url }}" alt="Conceptual diagram of the Yarkovsky effect acting on a rotating asteroid" />
     <figcaption class="media-caption">Figure 2. Conceptual illustration of the Yarkovsky effect. Solar heating and delayed thermal re-radiation generate a weak but persistent force that can gradually change an asteroid's semimajor axis. Although the force is small, it becomes important over long time-scales and can help drive orbital migration into dynamically different NEO classes.</figcaption>
   </figure>
 
   <figure class="figure-card">
-    <img loading="lazy" decoding="async" class="figure-image-wide" src="{{ '/assets/images/Artiras/Vatira_2020AV2.webp' | relative_url }}" alt="Orbit of 2020 AV2 relative to Mercury, Venus, and Earth" />
+    <img loading="lazy" decoding="async" class="figure-image-wide" src="{{ '/assets/images/Atiras/Vatira_2020AV2.webp' | relative_url }}" alt="Orbit of 2020 AV2 relative to Mercury, Venus, and Earth" />
     <figcaption class="media-caption">Figure 3. Orbital configuration of `2020 AV2`, the first confirmed Vatira asteroid. Its orbit lies entirely inside that of Venus, making it a key example for understanding how Atira-like objects may migrate into the innermost stable asteroid region through long-term dynamical evolution.</figcaption>
   </figure>
 
   <figure class="figure-card">
-    <img loading="lazy" decoding="async" class="figure-image-wide" src="{{ '/assets/images/Artiras/210327_timeW_aeiplot_Atira23_obli_0_40.0Myr_all_helio.webp' | relative_url }}" alt="Long-term orbital distribution of simulated Atira particles under Yarkovsky-driven evolution" />
+    <img loading="lazy" decoding="async" class="figure-image-wide" src="{{ '/assets/images/Atiras/210327_timeW_aeiplot_Atira23_obli_0_40.0Myr_all_helio.webp' | relative_url }}" alt="Long-term orbital distribution of simulated Atira particles under Yarkovsky-driven evolution" />
     <figcaption class="media-caption">Figure 4. Distribution of simulated Atira test particles in semimajor axis-eccentricity and semimajor axis-inclination space after long-term integration with Yarkovsky forcing. The density pattern illustrates how particles spread into neighboring NEO classes, including the Vatira region, while others evolve toward more eccentric Earth-crossing orbits.</figcaption>
   </figure>
 </div>
